@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4571 >>
+stream
+BT /F2 20 Tf 0.06 0.06 0.08 rg 1 0 0 1 48 755 Tm (ANJALI SINGH) Tj ET
+BT /F1 10.5 Tf 0.3 0.32 0.38 rg 1 0 0 1 48 739 Tm (Full-Stack Developer | AI Enthusiast | Problem Solver) Tj ET
+BT /F1 9.5 Tf 0.25 0.25 0.3 rg 1 0 0 1 48 725 Tm (Email: aanjalisingh70@gmail.com  |  IIIT Lucknow  |  Lucknow, India) Tj ET
+BT /F2 10 Tf 0.15 0.2 0.35 rg 1 0 0 1 48 707 Tm (EDUCATION) Tj ET
+0.8 0.8 0.84 RG 0.7 w 48 702 m 564 702 l S
+BT /F2 10.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 688 Tm (Indian Institute of Information Technology, Lucknow) Tj ET
+BT /F1 9.5 Tf 0.3 0.3 0.35 rg 1 0 0 1 455 688 Tm (July 2024 - June 2028) Tj ET
+BT /F1 9.5 Tf 0.2 0.2 0.24 rg 1 0 0 1 48 674 Tm (B.Tech in Information Technology  |  CGPA: 8.5) Tj ET
+BT /F2 10 Tf 0.15 0.2 0.35 rg 1 0 0 1 48 656 Tm (TECHNICAL SKILLS) Tj ET
+0.8 0.8 0.84 RG 0.7 w 48 651 m 564 651 l S
+BT /F1 9.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 637 Tm (Programming Languages: C++, JavaScript, Python, SQL) Tj ET
+BT /F1 9.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 624 Tm (Frontend: React.js, HTML, CSS, Tailwind CSS, Vite) Tj ET
+BT /F1 9.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 611 Tm (Backend & Databases: Node.js, Express.js, MongoDB, MySQL) Tj ET
+BT /F1 9.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 598 Tm (Tools & Platforms: GitHub, VS Code, Figma, Canva, Linux, Windows, Web) Tj ET
+BT /F2 10 Tf 0.15 0.2 0.35 rg 1 0 0 1 48 567 Tm (PROJECTS) Tj ET
+0.8 0.8 0.84 RG 0.7 w 48 562 m 564 562 l S
+BT /F2 10.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 548 Tm (CineAI - AI Movie Recommender) Tj ET
+BT /F1 9 Tf 0.3 0.32 0.38 rg 1 0 0 1 405 548 Tm (React, Vite, Groq API, Vercel) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 535 Tm (- Conversational AI movie recommendation app integrated with Groq API \(Llama 3.3 70B\).) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 523 Tm (- Supports mood-based discovery, genre/audience/Bollywood/Korean filters, watchlist, star ratings,) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 511 Tm (  Surprise Me feature, and dark/light mode.) Tj ET
+BT /F2 10.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 495 Tm (Seraphim - Social Awareness Club Platform) Tj ET
+BT /F1 9 Tf 0.3 0.32 0.38 rg 1 0 0 1 385 495 Tm (React, Node.js, Express.js, MongoDB) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 482 Tm (- Responsive platform featuring donations, social initiatives, volunteer stories, events,) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 470 Tm (  awareness campaigns, user authentication, and registration system.) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 458 Tm (- Owned frontend and backend development within a group project, from component design to deployment.) Tj ET
+BT /F2 10.5 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 442 Tm (Certi-Chain - Decentralized Certificate Platform) Tj ET
+BT /F1 9 Tf 0.3 0.32 0.38 rg 1 0 0 1 365 442 Tm (React, Solidity, Ethers.js, MetaMask, IPFS) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 429 Tm (- Decentralized platform for issuing and verifying tamper-proof academic certificates.) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 417 Tm (- Built with blockchain-based credentials, IPFS storage, MetaMask wallet integration, and hash verification.) Tj ET
+BT /F1 9.2 Tf 0.1 0.1 0.12 rg 1 0 0 1 54 405 Tm (- Owned complete frontend implementation and integrated wallet connectivity and verification flows.) Tj ET
+BT /F2 10 Tf 0.15 0.2 0.35 rg 1 0 0 1 48 387 Tm (ACHIEVEMENTS & COMPETITIVE PROGRAMMING) Tj ET
+0.8 0.8 0.84 RG 0.7 w 48 382 m 564 382 l S
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 368 Tm (- 900+ problems solved across LeetCode and Codeforces.) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 355 Tm (- Knight rating on LeetCode  |  Pupil rating on Codeforces  |  3-Star rating on CodeChef.) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 342 Tm (- 3rd Rank at HackVega 2.0 among 47,000+ participants.) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 329 Tm (- Semifinalist at Flipkart Grid 8.0.) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 316 Tm (- Grand Finale Finalist at Hackofiesta 6.0 - AISpire UP Hackathon.) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 303 Tm (- Top 20% performer in Goldman Sachs India Hackathon 2026.) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 290 Tm (- STEM for Her Scholar \(2024-Present\).) Tj ET
+BT /F2 10 Tf 0.15 0.2 0.35 rg 1 0 0 1 48 259 Tm (AREAS OF INTEREST) Tj ET
+0.8 0.8 0.84 RG 0.7 w 48 254 m 564 254 l S
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 240 Tm (Full-stack development, AI-powered applications, Software engineering, Data structures & algorithms,) Tj ET
+BT /F1 9.3 Tf 0.1 0.1 0.12 rg 1 0 0 1 48 227 Tm (Competitive programming, Building useful real-world products.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004874 00000 n 
+0000004944 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5019
+%%EOF
