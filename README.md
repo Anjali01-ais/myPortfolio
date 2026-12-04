@@ -1,78 +1,101 @@
-# Anjali Singh — Developer Portfolio
+Anjali Singh --- Developer Portfolio
+A personal portfolio showcasing my work in full-stack development,
+AI-powered applications, competitive programming, and software
+engineering.
+About
+I'm Anjali Singh, a B.Tech Information Technology student at the Indian
+Institute of Information Technology, Lucknow (2024--2028). I enjoy
+building useful web applications, integrating AI into products, and
+solving algorithmic problems.
+- CGPA: 8.5
+- Focus: Full-stack development, AI applications, software
+  engineering, and DSA
+- Competitive programming: 900+ problems solved across LeetCode
+  and Codeforces
+Portfolio Highlights
+- About Me --- education, interests, and background
+- Technical Skills --- languages, frontend, backend, databases,
+  and tools
+- Featured Projects --- CineAI, Seraphim, and Certi-Chain
+- Achievements --- hackathons, competitive programming, and
+  scholarship
+- Education --- IIIT Lucknow
+- Contact --- links to connect and discuss opportunities
+Featured Projects
+CineAI --- AI Movie Recommender
+A conversational movie recommendation app that uses mood, genre,
+language, and audience preferences.
 
-Personal portfolio website for **Anjali Singh** (B.Tech Information Technology, IIIT Lucknow), built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion.
+Highlights: Groq API (Llama 3.3 70B), watchlist, ratings, dark/light
+mode, Bollywood and Korean language filters, and a Surprise Me feature.
 
-## Features
+Tech: React, Vite, Groq API, Vercel
+Seraphim --- Social Awareness Club Platform
+A responsive platform for a social awareness club, with sections for
+donations, initiatives, volunteer stories, events, and campaigns.
 
-- **Editorial Dark UI**: High-contrast dark theme with subtle grid geometry, responsive typography, and `prefers-reduced-motion` support.
-- **Interactive Hero Canvas**: Switchable architecture preview (`Full-Stack`, `AI / LLM`, `Problem Solving`) with custom SVG data-flow visualization.
-- **About & Categorized Skills**: Filterable technical skill groups without arbitrary proficiency bars.
-- **Interactive Project Showcases**: Custom UI mockups for **CineAI**, **Seraphim**, and **Certi-Chain** highlighting features, tech stack, and contributions.
-- **Achievements Dashboard**: Animated counters and category filters for competitive programming ratings, hackathons, and scholarships.
-- **Education Timeline**: Animated vertical timeline for IIIT Lucknow (2024–2028, CGPA 8.5).
-- **Accessible Navigation & Custom 404**: Sticky navbar with active section tracking, mobile menu drawer, keyboard navigation, and custom 404 fallback route.
-- **Resume Download & Contact Flow**: Direct PDF resume download (`public/Anjali_Singh_Resume.pdf`), one-click email copy, and a validated contact composer with optional endpoint delivery or clean `mailto:` fallback.
+Highlights: Authentication and registration system. I contributed to
+the frontend and backend within a group project.
 
-## Tech Stack
+Tech: React, Node.js, Express.js, MongoDB
+Certi-Chain --- Decentralized Certificate Platform
+A platform concept for issuing and verifying tamper-resistant academic
+certificates using blockchain and decentralized storage.
 
-- **Framework**: React 19 + TypeScript
-- **Build Tool**: Vite 6
-- **Styling**: Tailwind CSS v4
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-- **Deployment**: Vercel
+Highlights: Certificate verification, IPFS storage, MetaMask
+integration, and hash-based verification. I owned the frontend
+implementation within a group project.
 
-## Local Installation & Commands
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-3. Type-check and build for production:
-   ```bash
-   npm run lint
-   npm run build
-   ```
-
-4. Preview the production build locally:
-   ```bash
-   npm run preview
-   ```
-
-## Customizing Links & Content
-
-All profile details, links, projects, skills, and achievements live in [`src/data/portfolioData.ts`](src/data/portfolioData.ts).
-
-Before deploying, replace the placeholder URLs marked with `REPLACE_WITH_`:
-- `social.github`
-- `social.linkedin`
-- `social.leetcode`, `social.codeforces`, `social.codechef` (optional)
-- `projects[0].githubUrl` & `projects[0].liveUrl` (CineAI)
-- `projects[1].githubUrl` & `projects[1].liveUrl` (Seraphim)
-- `projects[2].githubUrl` & `projects[2].liveUrl` (Certi-Chain)
-- Replace `public/Anjali_Singh_Resume.pdf` with your latest PDF resume if desired.
-
-## Environment Variables (Optional)
-
-| Variable | Required | Description |
-| --- | --- | --- |
-| `VITE_CONTACT_ENDPOINT` | No | Optional Formspree or serverless POST endpoint for the contact form. If unset, the form composes a `mailto:` email instead. |
-
-> Never put secret API keys in `VITE_*` environment variables, as Vite embeds them into client bundles.
-
-## Deploying on Vercel
-
-1. Push this repository to GitHub, GitLab, or Bitbucket.
-2. Go to [Vercel](https://vercel.com) and click **Add New... → Project**.
-3. Import your repository. Vercel will auto-detect **Vite**:
-   - **Framework Preset**: `Vite`
-   - **Build Command**: `npm run build`
-   - **Output Directory**: `dist`
-4. (Optional) Add `VITE_CONTACT_ENDPOINT` under **Environment Variables** if using an external form endpoint.
-5. Click **Deploy**. `vercel.json` handles SPA routing and PDF headers automatically.
+Tech: React, Solidity, Ethers.js, MetaMask, IPFS
+Achievements
+- 3rd rank at HackVega 2.0 among 47,000+ participants
+- Semifinalist at Flipkart Grid 8.0
+- Grand Finale Finalist at Hackofiesta 6.0 --- AISpire UP Hackathon
+- Top 20% performer in Goldman Sachs India Hackathon 2026
+- STEM for Her Scholar (2024--Present)
+- Knight on LeetCode, Pupil on Codeforces, and 3-Star on CodeChef
+Tech Stack
+- Languages: C++, JavaScript, Python, SQL
+- Frontend: React, HTML, CSS, Tailwind CSS, Vite
+- Backend: Node.js, Express.js
+- Databases: MongoDB, MySQL
+- Tools & Platforms: GitHub, VS Code, Figma, Canva, Linux
+Getting Started
+Prerequisites
+- Node.js (LTS recommended)
+- npm
+Install dependencies
+npm install
+Run the development server
+npm run dev
+Create a production build
+npm run build
+Preview the production build
+npm run preview
+Customize Before Deployment
+Update the portfolio data/configuration with your real profile links and
+project URLs:
+- GitHub profile and repository links
+- LinkedIn profile
+- Live project URLs
+- Resume file (place it in the project's public assets folder and
+  update the download path)
+- Contact email, if it changes
+Replace any sample or placeholder links before publishing.
+Deploy on Vercel
+1. Push the project to a GitHub repository.
+2. Sign in to Vercel and select Add New →
+   Project.
+3. Import the GitHub repository.
+4. Confirm the build settings:
+   - Build command: npm run build
+   - Output directory: dist
+   - Install command: npm install
+5. Add any required environment variables in Vercel Project Settings.
+   Never commit API keys or secrets.
+6. Click Deploy.
+For future updates, push changes to the connected GitHub branch; Vercel
+can automatically build and deploy them.
+Contact
+- Email: aanjalisingh70@gmail.com
+Designed and built by Anjali Singh.
